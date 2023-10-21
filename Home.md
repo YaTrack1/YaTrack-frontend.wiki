@@ -24,4 +24,7 @@ https://disk.yandex.ru/i/-lWaCpeq7D1oGA
 Онбординг 
 https://norikov.notion.site/23-c9dcfa7a100947faa53b2ff445792f65 
 
+Брендбук 
+https://caring-result-2c0.notion.site/4f98e4aee07d41c6b9f54597beffaee7
+
 
