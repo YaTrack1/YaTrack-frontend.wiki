@@ -1,0 +1,24 @@
+Welcome to the YaTrack-frontend wiki!
+
+Прототип 
+https://www.figma.com/file/9lXBZOHTWHBp8kBxczCuyj/Untitled?type=design&node-id=0%3A1&mode=design&t=AmZYHmWmrhw9bazf-1
+
+Endpoints по страницам 
+https://docs.google.com/document/d/117SKefDHqgLyoNVT3HPG61_GmCdYXdeOyB2YyHr3VG0/edit
+
+Фич-лист 
+https://docs.google.com/spreadsheets/d/1SS-YhuzRAIp7FMd9eVsDMd7ZvOJvSPgRCd6yMpJlaUA/edit#gid=484437962
+
+Бэкенд 
+
+Редок 
+
+Сваггер
+
+ТЗ
+https://disk.yandex.ru/i/-lWaCpeq7D1oGA
+
+Онбординг 
+https://norikov.notion.site/23-c9dcfa7a100947faa53b2ff445792f65 
+
+
