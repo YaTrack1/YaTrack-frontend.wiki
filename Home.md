@@ -15,6 +15,9 @@ https://docs.google.com/spreadsheets/d/1SS-YhuzRAIp7FMd9eVsDMd7ZvOJvSPgRCd6yMpJl
 
 Сваггер
 
+Доскав Kaiten
+https://shamankhanty.kaiten.ru/space/155160
+
 ТЗ
 https://disk.yandex.ru/i/-lWaCpeq7D1oGA
 
