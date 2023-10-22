@@ -3,6 +3,9 @@ Welcome to the YaTrack-frontend wiki!
 Прототип 
 https://www.figma.com/file/9lXBZOHTWHBp8kBxczCuyj/Untitled?type=design&node-id=0%3A1&mode=design&t=AmZYHmWmrhw9bazf-1
 
+UI Kit 
+https://www.figma.com/file/29rFFndIvvdFib9HbSal9J/UI-KIT.-%D0%9A%D0%B0%D1%80%D1%8C%D0%B5%D1%80%D0%BD%D1%8B%D0%B9-%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80?type=design&node-id=0-1&mode=design&t=L3naOqypP1H8MZyP-0
+
 Endpoints по страницам 
 https://docs.google.com/document/d/117SKefDHqgLyoNVT3HPG61_GmCdYXdeOyB2YyHr3VG0/edit
 
